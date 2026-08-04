@@ -10,6 +10,7 @@ from tkinter import ttk, messagebox
 import requests
 import json
 from datetime import datetime
+
 import threading
 
   #  Адрес API CoinGecko (без ключа)
@@ -21,6 +22,7 @@ CRYPTO_CURRENCIES = {
     "ethereum": ("ETH", "Ethereum"),
     "tether": ("USDT", "Tether"),
     "bnb": ("BNB", "BNB"),
+
     "solana": ("SOL", "Solana"),
     "xrp": ("XRP", "XRP"),
     "cardano": ("ADA", "Cardano"),
